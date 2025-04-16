@@ -64,7 +64,7 @@ Dispara um alerta de segurança com a imagem anexada respeitando um intervalo m�
 Desenhar um retângulo com o label sobre a área passada como parâmetro.
 
 ### Envio de alerta
-O projeto ao detectar um objeto cortante ele enviará um email com a imagem anexada, isso é possível através da função **send_email **disponibilizada em **email_service.py**.
+O projeto ao detectar um objeto cortante ele enviará um email com a imagem anexada, isso é possível através da função **send_email** disponibilizada em **email_service.py**.
 
 `def send_email(subject, body, attachment_content=None, attachment_name=None, attachment_type='image/jpg'):`
 Função que recebe título, conteúdo e imagem para anexo (opcional), para enviar para o destino informado em **.env**; é necessário que as seguintes variáveis estejam definidas:
