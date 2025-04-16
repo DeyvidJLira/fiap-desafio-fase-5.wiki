@@ -1,5 +1,7 @@
 # Bem vindo a documentação do projeto, aqui terá mais alguns detalhes do projeto que não constam no Readme.
 
+Caso já queira executar direto no colab, basta acessar: https://colab.research.google.com/drive/153mcmwWoSCypodpIetesmG2X0Iyg0Qv0?usp=sharing
+
 ## São dependências desse projeto:
 * Ultralytics (https://docs.ultralytics.com/)
 * Sendgrid (https://github.com/sendgrid/sendgrid-python/)
@@ -25,11 +27,11 @@ Após isso `Basta executar o arquivo main.py`
 
 O projeto em si é composto basicamente de três fases:
 
-1. Dividir imagens e rótulos em treino, teste e avaliação;
+1. Dividir imagens e rótulos em treino, teste e avaliação (opcional usando a função contida em útil ou manualmente);
 2. Treinar o modelo a partir de um existente;
 3. Processar vídeo.
 
-O ponto de partida para todas essas operações é o arquivo main.py.
+O ponto de partida é o arquivo main.py.
 
 ### Constantes (constants.py)
 A maior parte das constantes do projeto estão centralizadas aqui, no arquivo você encontrará comentário sobre o papel de algumas delas.
