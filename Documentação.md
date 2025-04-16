@@ -34,7 +34,7 @@ O projeto em si é composto basicamente de três fases:
 O ponto de partida é o arquivo main.py.
 
 ### Constantes (constants.py)
-A maior parte das constantes do projeto estão centralizadas aqui, no arquivo você encontrará comentário sobre o papel de algumas delas.
+A maior parte das constantes do projeto estão centralizadas aqui, no arquivo você encontrará comentários sobre o papel de algumas delas.
 
 ### Treinamento (train_model.py)
 Contém uma única função, que justamente carrega o modelo base (constante **BASE_MODEL**), e realiza o treinamento segundo o arquivo de configuração indicado em **DATASET_CONFIG_FILE**, após o treinamento ser concluído o modelo treinado é salvo com o nome conforme **FINE_TUNED_MODEL**.
@@ -53,7 +53,7 @@ Diferente a anterior, essa vai carregar um arquivo de vídeo ao invés de ser em
 
 `def detect_in_frame(model: YOLO, frame):`
 
-Pega os resultados vindo do processamento do modelo para cada frame, e caso o _confidence_ esteja dentro do limite definido na constante **CONFIDENCE **e a label esteja na WARNING_LIST, então é chamado as funções **handle_warning** e **draw_rectangle**;
+Pega os resultados vindo do processamento do modelo para cada frame, e caso o _confidence_ esteja dentro do limite definido na constante **CONFIDENCE** e a label esteja na **WARNING_LIST**, então é chamado as funções **handle_warning** e **draw_rectangle**;
 
 `def handle_warning(label, confidence, frame):`
 
